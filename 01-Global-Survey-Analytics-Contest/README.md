@@ -25,8 +25,7 @@ An interactive Power BI contest report analyzing respondent demographics, life-s
 ---
 
 ## Screenshots
-> *Add 1–2 exported dashboard screenshots into the `screenshots/` folder and link them here:*
-> `![Executive Dashboard](./screenshots/overview.png)`
+![Survey Response Dashboard](./screenshots/overview.png)
 
 ---
 
